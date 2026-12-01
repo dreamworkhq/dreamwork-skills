@@ -5,7 +5,7 @@ Ten job-search skills for AI agents, built from what [Dreamwork](https://www.dre
 Dreamwork runs an agent that applies to jobs for people. It reads over a million live listings, writes the resume and letter for each role, fills the employer's form, and watches the inbox for what comes back. These skills carry the rules that work taught us. They run in Claude Code, Codex, Cursor, OpenClaw and any agent that reads `SKILL.md` files. No account is needed.
 
 ```bash
-npx skills add cojo-eth/dreamwork-skills
+npx skills add dreamworkhq/dreamwork-skills
 ```
 
 ## The skills
